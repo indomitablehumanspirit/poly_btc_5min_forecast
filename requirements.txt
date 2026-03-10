@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+websocket-client
+py-clob-client
+requests
+python-dotenv
